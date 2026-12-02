@@ -1,0 +1,4 @@
+curve_inputs,n_model_features,rmse_bps,skill,delta_vs_raw_bps,t_vs_raw
+raw,11,84.444800,0.012831,0.000000,
+1 PCs,9,91.791534,-0.073053,7.346734,1.835578
+2 PCs,10,87.559193,-0.023576,3.114393,1.574801

@@ -1,0 +1,17 @@
+step,removed,n_units,rmse_bps,skill,delta_rmse_bps,t_stat,remaining
+0,(none),16,84.862006,0.011068,0.000000,,"k,yield_3m_origin,yield_6m_origin,yield_12m_origin,yield_24m_origin,yield_36m_origin,yield_60m_origin,yield_84m_origin,yield_120m_origin,inflation,unemployment_rate,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,fed_funds_chg_6m,sentiment_score"
+1,fed_funds_chg_6m,15,81.896402,0.045627,-2.965603,-1.635762,"k,yield_3m_origin,yield_6m_origin,yield_12m_origin,yield_24m_origin,yield_36m_origin,yield_60m_origin,yield_84m_origin,yield_120m_origin,inflation,unemployment_rate,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+2,unemployment_rate,14,81.254475,0.053108,-0.641928,-0.584732,"k,yield_3m_origin,yield_6m_origin,yield_12m_origin,yield_24m_origin,yield_36m_origin,yield_60m_origin,yield_84m_origin,yield_120m_origin,inflation,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+3,yield_84m_origin,13,81.089491,0.055030,-0.164984,-1.374539,"k,yield_3m_origin,yield_6m_origin,yield_12m_origin,yield_24m_origin,yield_36m_origin,yield_60m_origin,yield_120m_origin,inflation,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+4,yield_6m_origin,12,81.006256,0.056000,-0.083234,-0.318701,"k,yield_3m_origin,yield_12m_origin,yield_24m_origin,yield_36m_origin,yield_60m_origin,yield_120m_origin,inflation,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+5,yield_60m_origin,11,80.948045,0.056679,-0.058211,-0.562922,"k,yield_3m_origin,yield_12m_origin,yield_24m_origin,yield_36m_origin,yield_120m_origin,inflation,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+6,yield_3m_origin,10,80.839920,0.057939,-0.108125,-0.414965,"k,yield_12m_origin,yield_24m_origin,yield_36m_origin,yield_120m_origin,inflation,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+7,yield_36m_origin,9,80.745746,0.059036,-0.094174,-0.743765,"k,yield_12m_origin,yield_24m_origin,yield_120m_origin,inflation,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+8,k,8,80.766787,0.058791,0.021040,0.205186,"yield_12m_origin,yield_24m_origin,yield_120m_origin,inflation,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+9,fed_funds_rate,7,80.401565,0.063047,-0.365222,-0.510989,"yield_12m_origin,yield_24m_origin,yield_120m_origin,inflation,unemployment_chg,fed_funds_chg_3m,sentiment_score"
+10,fed_funds_chg_3m,6,80.307586,0.064142,-0.093979,-0.247079,"yield_12m_origin,yield_24m_origin,yield_120m_origin,inflation,unemployment_chg,sentiment_score"
+11,yield_24m_origin,5,79.834877,0.069651,-0.472709,-2.368823,"yield_12m_origin,yield_120m_origin,inflation,unemployment_chg,sentiment_score"
+12,yield_12m_origin,4,78.929963,0.080196,-0.904914,-0.731421,"yield_120m_origin,inflation,unemployment_chg,sentiment_score"
+13,unemployment_chg,3,78.995313,0.079435,0.065350,0.186015,"yield_120m_origin,inflation,sentiment_score"
+14,inflation,2,79.175202,0.077338,0.179889,-0.190708,"yield_120m_origin,sentiment_score"
+15,yield_120m_origin,1,88.739729,-0.034121,9.564527,2.048003,sentiment_score
