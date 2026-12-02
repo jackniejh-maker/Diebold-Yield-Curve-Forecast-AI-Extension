@@ -1,0 +1,12 @@
+step,removed,n_units,rmse_bps,skill,delta_rmse_bps,t_stat,remaining
+0,(none),11,84.444800,0.012831,0.000000,,"k,beta1_origin,beta2_origin,beta3_origin,inflation,unemployment_rate,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,fed_funds_chg_6m,sentiment_score"
+1,unemployment_rate,10,83.160009,0.027850,-1.284791,-0.920940,"k,beta1_origin,beta2_origin,beta3_origin,inflation,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,fed_funds_chg_6m,sentiment_score"
+2,inflation,9,82.318540,0.037687,-0.841470,-0.249980,"k,beta1_origin,beta2_origin,beta3_origin,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,fed_funds_chg_6m,sentiment_score"
+3,fed_funds_chg_6m,8,81.211904,0.050624,-1.106635,-0.509373,"k,beta1_origin,beta2_origin,beta3_origin,unemployment_chg,fed_funds_rate,fed_funds_chg_3m,sentiment_score"
+4,fed_funds_chg_3m,7,79.625884,0.069165,-1.586020,-0.571502,"k,beta1_origin,beta2_origin,beta3_origin,unemployment_chg,fed_funds_rate,sentiment_score"
+5,unemployment_chg,6,78.703918,0.079943,-0.921966,-0.311932,"k,beta1_origin,beta2_origin,beta3_origin,fed_funds_rate,sentiment_score"
+6,beta2_origin,5,78.510722,0.082201,-0.193197,-0.139335,"k,beta1_origin,beta3_origin,fed_funds_rate,sentiment_score"
+7,k,4,79.276970,0.073244,0.766248,0.335980,"beta1_origin,beta3_origin,fed_funds_rate,sentiment_score"
+8,beta3_origin,3,78.920860,0.077407,-0.356110,-0.265486,"beta1_origin,fed_funds_rate,sentiment_score"
+9,fed_funds_rate,2,82.684304,0.033412,3.763444,1.294907,"beta1_origin,sentiment_score"
+10,beta1_origin,1,88.636137,-0.036166,5.951833,1.151053,sentiment_score

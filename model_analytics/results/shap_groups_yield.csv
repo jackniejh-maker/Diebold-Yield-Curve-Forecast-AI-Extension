@@ -1,0 +1,6 @@
+group,n_features,mean_abs_shap_bps,share_pct
+macro,3,23.659575,32.404354
+policy,3,20.791182,28.475779
+curve,8,15.264381,20.906227
+horizon,1,8.337840,11.419577
+sentiment,1,4.960588,6.794063
