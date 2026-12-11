@@ -13,8 +13,7 @@ from dotenv import load_dotenv
 from fredapi import Fred
 
 
-# Building the Runable Function First 
-# orecast the yield curve for the next h months from one base month
+# Forecast the yield curve for the next h months from one base month
 def baseline_main(yields: pd.DataFrame, base_month: str, h: int) -> pd.DataFrame:
     # Inputs:
     # yields: DataFrame containing monthly yield data (the CSV file from FRED)
@@ -116,7 +115,12 @@ def pull_yields(START:str = "1996-01-01", api_key:str = None) -> pd.DataFrame:
 def main():
 
     # Read the csv
-     data = pull_yields(api_key="...") #PLEASE INPUT THE FRED API KEY
+     # FRED key comes from the FRED_API_KEY variable in the repo-root .env file
+     load_dotenv(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env"))
+     api_key = os.getenv("FRED_API_KEY")
+     if not api_key:
+         raise ValueError("FRED_API_KEY not set. Add it to .env (see .env.example).")
+     data = pull_yields(api_key=api_key)
 
      # CHECKS and CLEANING DATA ----------------------
      # Check if all required columns are present in the data

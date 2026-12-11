@@ -1,0 +1,106 @@
+{
+ "tested_before": [
+  "sentiment_change_prev_statement"
+ ],
+ "priority": [
+  "err_lag1_yield_3m",
+  "err_avg3_yield_3m",
+  "err_lag1_yield_6m",
+  "err_avg3_yield_6m",
+  "err_lag1_yield_12m",
+  "err_avg3_yield_12m",
+  "err_lag1_yield_24m",
+  "err_avg3_yield_24m",
+  "err_lag1_yield_36m",
+  "err_avg3_yield_36m",
+  "err_lag1_yield_60m",
+  "err_avg3_yield_60m",
+  "err_lag1_yield_84m",
+  "err_avg3_yield_84m",
+  "err_lag1_yield_120m",
+  "err_avg3_yield_120m",
+  "ar_move_yield_3m",
+  "ar_move_yield_6m",
+  "ar_move_yield_12m",
+  "ar_move_yield_24m",
+  "ar_move_yield_36m",
+  "ar_move_yield_60m",
+  "ar_move_yield_84m",
+  "ar_move_yield_120m"
+ ],
+ "curve_shape": [
+  "spread_10y3m",
+  "spread_10y2y",
+  "spread_2y3m",
+  "fly_2_5_10",
+  "inverted_months",
+  "y10_chg_3m",
+  "y10_chg_12m"
+ ],
+ "volatility": [
+  "vol_curve_12m"
+ ],
+ "regime": [
+  "real_ff",
+  "zlb_flag",
+  "taylor_gap",
+  "infl_chg_3m",
+  "infl_chg_6m",
+  "unemp_chg_12m",
+  "sahm_gap",
+  "months_since_ff_change",
+  "n_hikes_6m",
+  "n_cuts_6m"
+ ],
+ "sentiment_dynamics": [
+  "sentiment_avg3",
+  "months_since_statement",
+  "sentiment_x_mss",
+  "sentiment_vs_policy"
+ ],
+ "risk": [
+  "vix_level",
+  "vix_chg_1m",
+  "baa10y_level",
+  "baa10y_chg_3m",
+  "epu_level",
+  "epu_chg_3m"
+ ],
+ "inflation_expectations": [
+  "t10yie_level",
+  "t10yie_chg_3m",
+  "t5yifr_level",
+  "mich_level",
+  "mich_chg_3m",
+  "core_pce_yoy",
+  "core_pce_yoy_chg_3m",
+  "cleveland_infl10y",
+  "cleveland_infl10y_chg_3m"
+ ],
+ "policy_expectations": [
+  "walcl_chg_3m_pct",
+  "walcl_chg_12m_pct",
+  "slope_1y_ff",
+  "slope_2y_ff"
+ ],
+ "real_activity": [
+  "claims_4wk",
+  "claims_4wk_chg_3m_pct",
+  "payrolls_3m_avg_chg",
+  "payrolls_yoy_pct",
+  "cfnai_ma3"
+ ],
+ "global_supply": [
+  "dollar_chg_3m_pct",
+  "dollar_chg_12m_pct",
+  "oil_chg_3m_pct",
+  "oil_chg_12m_pct",
+  "de10y_chg_3m",
+  "us_minus_de_10y",
+  "jp10y_chg_3m",
+  "us_minus_jp_10y",
+  "deficit_12m_tn",
+  "debt_yoy_pct"
+ ],
+ "text_scores": []
+}

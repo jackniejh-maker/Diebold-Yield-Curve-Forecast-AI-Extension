@@ -1,0 +1,14 @@
+,group,oracle_vs_var,best_feasible_vs_var,best_rule
+vol_curve_12m,volatility,-1.54486,1.19047,soft
+vix_level,volatility,-1.49567,2.58965,soft
+err_vol_6m,volatility,-1.74050,0.85913,kernel
+fed_funds_chg_6m,policy,-1.00442,2.45792,soft
+real_ff,policy,-0.61237,2.59163,soft
+inflation,inflation,-1.04947,0.48046,soft
+t10yie_level,inflation,-0.55583,0.95006,soft
+spread_10y3m,curve,-1.29274,0.85425,soft
+baa10y_level,credit/uncertainty,-0.64538,2.83199,soft
+epu_level,credit/uncertainty,-1.93292,0.74494,kernel
+sahm_gap,labour cycle,-1.92666,3.95783,soft
+unemp_chg_12m,labour cycle,-2.14238,3.47125,soft
+sentiment_avg3,sentiment,-2.54207,2.86417,soft

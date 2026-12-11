@@ -1,0 +1,14 @@
+# In addition to the repository's requirements.txt
+numpy
+pandas
+scipy
+scikit-learn==1.9.1
+xgboost==3.4.1
+statsmodels
+pygam
+optuna
+pymc
+arch
+joblib
+matplotlib
+jupyter

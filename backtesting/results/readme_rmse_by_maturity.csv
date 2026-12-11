@@ -1,0 +1,29 @@
+scenario,model,3m,6m,1y,2y,3y,5y,7y,10y
+2008 financial crisis,Random walk,149,152,148,135,117,88,70,58
+2008 financial crisis,Diebold-Li baseline,206,189,188,174,158,128,100,68
+2008 financial crisis,Diebold-Li + XGBoost (beta-error),86,72,79,81,80,71,62,58
+2008 financial crisis,Diebold-Li + XGBoost (yield-error),121,94,92,84,87,75,73,67
+2014 recovery,Random walk,4,4,11,15,10,20,38,54
+2014 recovery,Diebold-Li baseline,61,50,35,30,39,59,67,61
+2014 recovery,Diebold-Li + XGBoost (beta-error),42,28,25,40,43,39,38,46
+2014 recovery,Diebold-Li + XGBoost (yield-error),16,22,11,12,20,26,22,18
+2017 low volatility,Random walk,52,54,43,30,21,13,16,22
+2017 low volatility,Diebold-Li baseline,36,41,39,28,17,22,28,20
+2017 low volatility,Diebold-Li + XGBoost (beta-error),68,73,72,64,54,40,38,51
+2017 low volatility,Diebold-Li + XGBoost (yield-error),58,55,37,28,25,26,22,18
+2019 policy pivot,Random walk,51,60,61,69,72,73,72,69
+2019 policy pivot,Diebold-Li baseline,18,19,25,41,56,73,75,65
+2019 policy pivot,Diebold-Li + XGBoost (beta-error),58,55,56,62,69,75,72,57
+2019 policy pivot,Diebold-Li + XGBoost (yield-error),51,56,60,69,73,74,68,66
+2020 COVID shock,Random walk,117,100,99,79,67,52,46,42
+2020 COVID shock,Diebold-Li baseline,95,86,73,64,64,65,59,41
+2020 COVID shock,Diebold-Li + XGBoost (beta-error),70,67,63,53,45,39,38,37
+2020 COVID shock,Diebold-Li + XGBoost (yield-error),65,58,54,46,44,57,68,69
+2022 rate hikes,Random walk,265,291,273,260,241,206,180,155
+2022 rate hikes,Diebold-Li baseline,258,287,278,266,242,196,169,156
+2022 rate hikes,Diebold-Li + XGBoost (beta-error),268,295,284,269,244,199,173,161
+2022 rate hikes,Diebold-Li + XGBoost (yield-error),306,321,302,284,267,224,190,156
+2025 holdout,Random walk,26,21,33,50,56,54,48,42
+2025 holdout,Diebold-Li baseline,31,42,58,72,71,61,55,57
+2025 holdout,Diebold-Li + XGBoost (beta-error),31,46,64,78,76,63,56,56
+2025 holdout,Diebold-Li + XGBoost (yield-error),62,61,70,85,95,81,70,62

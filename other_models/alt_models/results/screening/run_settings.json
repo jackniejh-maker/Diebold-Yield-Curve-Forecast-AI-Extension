@@ -1,0 +1,35 @@
+{
+  "window": "screening",
+  "origins": [
+    "2008-01-31",
+    "2020-12-31"
+  ],
+  "n_origins": 156,
+  "screen": [
+    "2008-01-31",
+    "2020-12-31"
+  ],
+  "holdout_start": "2022-01-31",
+  "training_rule": "target <= origin",
+  "retune_months": 12,
+  "seed": 42,
+  "hac_lag": 12,
+  "bootstrap_block": 12,
+  "mcs_size": 0.1,
+  "n_models": 68,
+  "data_sha256": {
+    "MLdatabase.csv": "599c4efc6499a8ac7b02b644d238a7f2ab73dfea9e9776a6fcc7de8ac8b44f5e",
+    "MLyielddatabase.csv": "16c778d6dc30414149a8459e4fe6b6ae666a0c50328e2ef91483ec3f3ff884a6"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "statsmodels": "0.15.0",
+    "pygam": "0.12.0",
+    "optuna": "5.1.0",
+    "pymc": "6.4.0",
+    "arch": "9.0.0"
+  }
+}

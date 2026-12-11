@@ -20,7 +20,7 @@ from main_model.nelson_siegel import COLUMNS, MATURITIES, LAMBDA, estimate_betas
 
 
 DEFAULT_DIR = ROOT / "data" / "yield_error_correction"
-DEFAULT_OUTPUT_DIR = DEFAULT_DIR / "corrected_yield_forcasts"
+DEFAULT_OUTPUT_DIR = DEFAULT_DIR / "corrected_yield_forecasts"
 DEFAULT_DATABASE = ROOT / "data" / "MLyielddatabase.csv"
 DEFAULT_YIELDS = ROOT / "data/error_correction/corrected_forecasts/baseline_yield_history.csv"
 KEYS = ["origin", "k", "target"]

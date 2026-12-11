@@ -1,3 +1,70 @@
+# --- Secrets ---------------------------------------------------------------
 .env
-.venv/
+.env.*
+!.env.example
+frontend/.streamlit/secrets.toml
+.streamlit/secrets.toml
+
+# --- Python ----------------------------------------------------------------
 __pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Notebooks / ML libraries ----------------------------------------------
+.ipynb_checkpoints/
+catboost_info/
+lightning_logs/
+mlruns/
+
+# --- Editors / OS ----------------------------------------------------------
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs / scratch --------------------------------------------------------
+*.log
+*.tmp
+~$*
+
+# --- Pulled data (recreated by scripts/notebooks) ---------------------------
+# Raw downloads and tables built directly from them. Rebuild with the script
+# named next to each line. Kept tracked on purpose (the GitHub Actions
+# workflows commit them back): data/macro.csv, data/fomc_statements.csv,
+# data/fomc_scores.csv, data/fomc_monthly_sentiment.csv.
+# model_analytics/additional_feature_screen.ipynb (REFRESH_EXTERNAL=True)
+data/external/
+# data/pull_yields.py
+data/yields_daily.csv
+# data/pull_yields.py
+data/treasury_yields_*.csv
+# data/collect_fomc.py
+data/fomc_missing.csv
+# data/ml_info_collector.py
+data/MLdatabase.csv
+# data/ml_yield_info_collector.py
+data/MLyielddatabase.csv
+# main_model/correct_forecasts.py
+data/error_correction/corrected_forecasts/baseline_yield_history.csv
+# main_model/correct_yield_forecasts.py
+data/yield_error_correction/corrected_yield_forecasts/baseline_yield_history.csv
+# other_models/alt_models/features/export_features.py
+other_models/alt_models/features/*_features_*.csv
+!data/.gitkeep

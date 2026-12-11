@@ -1,0 +1,106 @@
+{
+ "tested_before": [
+  "beta1_change_1m",
+  "beta1_change_3m",
+  "beta2_change_1m",
+  "beta2_change_3m",
+  "beta3_change_1m",
+  "beta3_change_3m",
+  "sentiment_change_prev_statement"
+ ],
+ "priority": [
+  "err_lag1_beta1",
+  "err_avg3_beta1",
+  "err_lag1_beta2",
+  "err_avg3_beta2",
+  "err_lag1_beta3",
+  "err_avg3_beta3",
+  "beta1_change_6m",
+  "beta1_change_12m",
+  "beta_dev_1",
+  "ar_move_beta1",
+  "beta2_change_6m",
+  "beta2_change_12m",
+  "beta_dev_2",
+  "ar_move_beta2",
+  "beta3_change_6m",
+  "beta3_change_12m",
+  "beta_dev_3",
+  "ar_move_beta3"
+ ],
+ "curve_shape": [
+  "spread_10y3m",
+  "spread_10y2y",
+  "spread_2y3m",
+  "fly_2_5_10",
+  "inverted_months",
+  "y10_chg_3m",
+  "y10_chg_12m"
+ ],
+ "volatility": [
+  "vol_curve_12m"
+ ],
+ "regime": [
+  "real_ff",
+  "zlb_flag",
+  "taylor_gap",
+  "infl_chg_3m",
+  "infl_chg_6m",
+  "unemp_chg_12m",
+  "sahm_gap",
+  "months_since_ff_change",
+  "n_hikes_6m",
+  "n_cuts_6m"
+ ],
+ "sentiment_dynamics": [
+  "sentiment_avg3",
+  "months_since_statement",
+  "sentiment_x_mss",
+  "sentiment_vs_policy"
+ ],
+ "risk": [
+  "vix_level",
+  "vix_chg_1m",
+  "baa10y_level",
+  "baa10y_chg_3m",
+  "epu_level",
+  "epu_chg_3m"
+ ],
+ "inflation_expectations": [
+  "t10yie_level",
+  "t10yie_chg_3m",
+  "t5yifr_level",
+  "mich_level",
+  "mich_chg_3m",
+  "core_pce_yoy",
+  "core_pce_yoy_chg_3m",
+  "cleveland_infl10y",
+  "cleveland_infl10y_chg_3m"
+ ],
+ "policy_expectations": [
+  "walcl_chg_3m_pct",
+  "walcl_chg_12m_pct",
+  "slope_1y_ff",
+  "slope_2y_ff"
+ ],
+ "real_activity": [
+  "claims_4wk",
+  "claims_4wk_chg_3m_pct",
+  "payrolls_3m_avg_chg",
+  "payrolls_yoy_pct",
+  "cfnai_ma3"
+ ],
+ "global_supply": [
+  "dollar_chg_3m_pct",
+  "dollar_chg_12m_pct",
+  "oil_chg_3m_pct",
+  "oil_chg_12m_pct",
+  "de10y_chg_3m",
+  "us_minus_de_10y",
+  "jp10y_chg_3m",
+  "us_minus_jp_10y",
+  "deficit_12m_tn",
+  "debt_yoy_pct"
+ ],
+ "text_scores": []
+}
