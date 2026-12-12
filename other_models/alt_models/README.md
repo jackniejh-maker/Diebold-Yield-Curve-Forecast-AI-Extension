@@ -103,6 +103,34 @@ change (negative = better):
   `var_direct` (54.6 bps).
 * `cleveland_infl10y*` has no values on the evaluation origins, so it enters as a constant.
 
+## Holdout test (notebook 10)
+
+The model list was frozen before any holdout forecast was made (`results/holdout/preregistration.json`).
+Every screening model was then run on origins 2022-01 to 2026-08 (56 origins) with unchanged code.
+The 2021 origins serve only as training data and selector history.
+
+| | holdout RMSE (bps) | screening RMSE (bps) |
+|---|---|---|
+| direct VAR (primary) | 79.8 | 54.6 |
+| soft regime rule, no-regime control | 83.3 | 56.0 |
+| soft[inflation] | 84.2 | 55.0 |
+| ridge + priority features | 84.4 | 58.7 |
+| AR (direct) | 86.0 | 57.2 |
+| no correction | 100.8 | 70.8 |
+| XGBoost baseline (yield, d2 n100) | 109.4 | 62.1 |
+
+* **Primary test passes.** VAR beats the XGBoost baseline by 30.9 bps (95% block-bootstrap interval
+  −44.0 to −0.4; one-sided DM p = 0.039).
+* **Against no correction, nothing is significant.** VAR is 19.7 bps better, but no Holm-adjusted DM
+  or Clark–West test reaches 5%. The MCS keeps VAR, the soft rules, ridge + priority, AR and no correction.
+* **The tree models and XGBoost variants do worse than making no correction on the holdout.** The
+  error-dynamics models (VAR, AR, priority lags) hold up. Every model has a large positive bias
+  (+30 to +70 bps), because the baseline under-forecast yields during the 2022 hiking cycle.
+* The screening ranking carries over moderately (Spearman 0.58 across the frozen list). The regime
+  rule adds nothing over its own no-regime control, which matches notebook 09.
+* Power is limited: 56 overlapping origins are about 4–5 independent years, and 2022 dominates the
+  loss.
+
 ## Choosing the model by regime (notebook 09)
 
 `09_regime_switching.ipynb` tests whether a combined model that picks or weights the correction model

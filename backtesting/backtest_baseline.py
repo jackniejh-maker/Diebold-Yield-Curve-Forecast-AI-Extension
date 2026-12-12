@@ -15,8 +15,11 @@ sys.path.insert(
 from baselinemodel_run import baseline_main, pull_yields
 
 
-# Replace with the FRED API key when running locally.
-API_KEY = "..."
+# FRED key is read from FRED_API_KEY in the repo-root .env file.
+from dotenv import load_dotenv
+
+load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+API_KEY = os.getenv("FRED_API_KEY")
 
 
 MATURITIES = ["3", "6", "12", "24", "36", "60", "84", "120"]
@@ -251,6 +254,8 @@ def run_backtest(data, name, base_month, h):
 
 def main():
 
+    if not API_KEY:
+        raise ValueError("FRED_API_KEY not set. Add it to .env (see .env.example).")
     data = pull_yields(api_key=API_KEY)
     data = prepare_data(data)
 

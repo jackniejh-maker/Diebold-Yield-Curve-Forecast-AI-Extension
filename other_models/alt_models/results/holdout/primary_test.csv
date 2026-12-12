@@ -1,0 +1,11 @@
+,value
+model,yield:var_direct
+vs,yield:xgb_d2_n100
+rmse_model,79.78780897193127
+rmse_baseline,109.39083346119882
+rmse_diff_bps,-30.930683938518143
+ci95_low,-44.01398090543807
+ci95_high,-0.40116557919108603
+dm_stat,-1.8006879112354361
+p_one_sided,0.03861804058286277
+reject_at_5pct,True
